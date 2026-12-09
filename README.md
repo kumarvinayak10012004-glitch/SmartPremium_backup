@@ -1,288 +1,156 @@
-\# 💰 SmartPremium – Insurance Premium Prediction Using Machine Learning
 
+# 💰 SmartPremium – Insurance Premium Prediction
 
+<p align="center">
+  <b>Machine Learning | Regression | XGBoost | Streamlit</b>
+</p>
 
-\## 📌 Project Overview
+## 📌 Project Overview
 
+SmartPremium is a machine learning-based application that predicts insurance premium amounts using customer and policy-related information.
 
+The project implements and compares four regression algorithms to identify the best-performing model using Root Mean Squared Error (RMSE). XGBoost achieved the lowest RMSE among the evaluated models and was selected for prediction.
 
-SmartPremium is a Machine Learning-based project that predicts insurance premium amounts based on customer information and policy-related details.
+A Streamlit application provides an interactive interface for generating insurance premium predictions.
 
+## 🎯 Problem Statement
 
+Insurance premiums depend on multiple customer and policy-related factors, including age, income, health score, smoking status, previous claims, credit score, and policy type.
 
-The project uses multiple regression algorithms to estimate insurance costs and compares their performance using RMSE (Root Mean Squared Error). The best-performing model is selected for making predictions through a Streamlit web application.
+The objective of this project is to apply regression techniques to estimate insurance premium amounts from these features.
 
+## 📊 Dataset Information
 
+- **Dataset:** Kaggle Playground Series – Season 4, Episode 12
+- **Target Variable:** `Premium Amount`
+- **Problem Type:** Regression
 
-\## 🎯 Problem Statement
+### Features Used
 
+- Age
+- Gender
+- Annual Income
+- Health Score
+- Smoking Status
+- Exercise Frequency
+- Previous Claims
+- Vehicle Age
+- Credit Score
+- Insurance Duration
+- Policy Type
 
+## ⚙️ Project Workflow
 
-Insurance premium calculation depends on several factors, such as age, annual income, health score, smoking status, previous claims, credit score, and policy type.
+1. **Data Loading:** Loaded the dataset using Pandas.
+2. **Exploratory Data Analysis:** Examined feature distributions and dataset characteristics.
+3. **Data Cleaning:** Identified and handled missing values.
+4. **Preprocessing:** Applied numerical and categorical imputation.
+5. **Categorical Encoding:** Used OneHotEncoder for categorical variables.
+6. **Model Training:** Trained four regression algorithms.
+7. **Model Evaluation:** Evaluated models using RMSE.
+8. **Model Selection:** Selected XGBoost based on the lowest RMSE.
+9. **Model Saving:** Saved model artifacts using Joblib.
+10. **Deployment:** Developed a Streamlit prediction interface.
 
+## 📈 Model Performance Comparison
 
+Four regression algorithms were evaluated using Root Mean Squared Error (RMSE).
 
-This project aims to use Machine Learning techniques to analyze these factors and predict the estimated insurance premium.
-
-
-
-\## 🧠 Skills Gained
-
-
-
-\- Exploratory Data Analysis (EDA)
-
-\- Data Cleaning and Preprocessing
-
-\- Handling Missing Values using SimpleImputer
-
-\- Categorical Encoding using OneHotEncoder
-
-\- Feature Selection
-
-\- Regression Model Training
-
-\- Model Evaluation using RMSE
-
-\- Model Comparison
-
-\- Model Saving using Joblib
-
-\- Streamlit Application Development
-
-\- Git and GitHub
-
-
-
-\## 🏷️ Domain
-
-
-
-Insurance | Finance | Data Science | Machine Learning
-
-
-
-\## 💼 Business Use Cases
-
-
-
-\- Estimated insurance premium calculation
-
-\- Customer risk analysis
-
-\- Insurance pricing support
-
-\- Data-driven decision-making
-
-\- Understanding factors affecting insurance costs
-
-
-
-\## 📊 Dataset Information
-
-
-
-\*\*Dataset:\*\* Kaggle Playground Series – Season 4, Episode 12
-
-
-
-\*\*Target Variable:\*\* `Premium Amount`
-
-
-
-\*\*Features Used:\*\*
-
-\- Age
-
-\- Gender
-
-\- Annual Income
-
-\- Health Score
-
-\- Smoking Status
-
-\- Exercise Frequency
-
-\- Previous Claims
-
-\- Vehicle Age
-
-\- Credit Score
-
-\- Insurance Duration
-
-\- Policy Type
-
-
-
-\## ⚙️ Project Approach
-
-
-
-1\. \*\*Data Loading:\*\* Loaded the insurance dataset using Pandas.
-
-2\. \*\*EDA:\*\* Explored the dataset and understood the distribution of features.
-
-3\. \*\*Data Cleaning:\*\* Identified and handled missing values.
-
-4\. \*\*Preprocessing:\*\* Applied numerical and categorical imputation.
-
-5\. \*\*Encoding:\*\* Used OneHotEncoder for categorical features.
-
-6\. \*\*Model Training:\*\* Trained four regression algorithms.
-
-7\. \*\*Model Evaluation:\*\* Compared models using RMSE.
-
-8\. \*\*Best Model Selection:\*\* Selected XGBoost based on the lowest RMSE.
-
-9\. \*\*Model Saving:\*\* Saved the trained model and preprocessing components using Joblib.
-
-10\. \*\*Deployment Interface:\*\* Developed a Streamlit application for insurance premium prediction.
-
-
-
-\## 📈 Model Comparison \& Results
-
-
-
-Four Machine Learning regression algorithms were evaluated.
-
-
-
-| Algorithm | RMSE |
-
+| Regression Model | RMSE |
 |---|---:|
-
 | Linear Regression | 863.3382 |
-
 | Decision Tree | 1233.3456 |
-
 | Random Forest | 859.1960 |
+| **XGBoost** | **847.8424** |
 
-| XGBoost | \*\*847.8424\*\* |
+### 🏆 Best Model: XGBoost
 
+XGBoost achieved the lowest RMSE of **847.8424** among the four evaluated models.
 
+This result indicates that XGBoost performed best on the evaluated dataset using the selected metric.
 
-\*\*Best Performing Model: XGBoost\*\*
+## 📏 Evaluation Metric
 
+**Root Mean Squared Error (RMSE)**
 
+RMSE measures the difference between actual and predicted values. A lower RMSE indicates better predictive performance.
 
-XGBoost achieved the lowest RMSE among the four tested models.
+## 🧠 Skills Demonstrated
 
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Preprocessing
+- Missing Value Imputation
+- Categorical Feature Encoding
+- Regression Model Development
+- Model Evaluation and Comparison
+- XGBoost
+- Model Serialization using Joblib
+- Streamlit Application Development
 
+## 🛠️ Technology Stack
 
-\## 📏 Evaluation Metric
+| Category | Tools |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Machine Learning | Scikit-learn, XGBoost |
+| Model Saving | Joblib |
+| Visualization | Matplotlib, Seaborn |
+| Deployment Interface | Streamlit |
+| Version Control | Git, GitHub |
 
+## 💼 Potential Business Applications
 
+- Insurance premium estimation
+- Customer risk assessment support
+- Insurance pricing analysis
+- Data-driven decision support
+- Understanding factors associated with premium amounts
 
-\*\*RMSE (Root Mean Squared Error):\*\*
+*This project is an educational machine learning application and is not a substitute for professional insurance underwriting.*
 
+## 📦 Project Deliverables
 
+- Data preprocessing workflow
+- Trained regression models
+- Model performance comparison
+- Saved model artifacts
+- Streamlit-based prediction application
 
-RMSE measures the difference between actual and predicted values. A lower RMSE indicates better prediction performance on the evaluated dataset.
+## ▶️ Run Locally
 
-
-
-\## 🛠️ Technologies Used
-
-
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Scikit-learn
-
-\- XGBoost
-
-\- Joblib
-
-\- Streamlit
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Git \& GitHub
-
-
-
-\## 📦 Project Deliverables
-
-
-
-\- Data preprocessing pipeline
-
-\- Trained regression models
-
-\- Model comparison results
-
-\- Saved model and preprocessing artifacts
-
-\- Streamlit-based prediction application
-
-\- GitHub project repository
-
-
-
-\## ▶️ How to Run the Project
-
-
-
-Clone the repository:
-
-
+### 1. Clone the repository
 
 ```bash
-
-git clone https://github.com/kumarvinayak10012004-glitch/SmartPremium\_backup.git
-
+git clone https://github.com/kumarvinayak10012004-glitch/SmartPremium_backup.git
 ```
 
-
-
-Install dependencies:
-
-
+### 2. Navigate to the project directory
 
 ```bash
+cd SmartPremium_backup
+```
 
+### 3. Install dependencies
+
+```bash
 pip install -r requirements.txt
-
 ```
 
-
-
-Run the Streamlit application:
-
-
+### 4. Run the Streamlit application
 
 ```bash
-
-python -m streamlit run app/streamlit\_app.py
-
+python -m streamlit run app/streamlit_app.py
 ```
 
+## 👨‍💻 Author
 
+**Vinayak Kumar**
 
-\## 👨‍💻 Author
+- GitHub: [kumarvinayak10012004-glitch](https://github.com/kumarvinayak10012004-glitch)
+- LinkedIn: [Vinayak Kumar](https://www.linkedin.com/in/vinayak-kumar-561757377/)
+- Portfolio: [Data Science Portfolio](https://kumarvinayak10012004-glitch.github.io/vinayak-portfolio/)
 
-
-
-\*\*Vinayak Kumar\*\*
-
-
-
-GitHub: \[kumarvinayak10012004-glitch](https://github.com/kumarvinayak10012004-glitch)
-
-
-
-\---
-
-
+---
 
 ⭐ If you find this project useful, consider giving it a star!
-
